@@ -10,9 +10,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/Hema8756/baileys-by-Sung"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-baileys-by-sung-dark.svg"><img src="assets/project-baileys-by-sung-light.svg" width="49%" alt="baileys-by-Sung"></picture></a>&nbsp;<a href="https://github.com/Hema8756/religious-website-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-religious-website-dark.svg"><img src="assets/project-religious-website-light.svg" width="49%" alt="religious-website-"></picture></a>
+<a href="https://github.com/Hema8756/religious-website-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-religious-website-dark.svg"><img src="assets/project-religious-website-light.svg" width="49%" alt="religious-website-"></picture></a>&nbsp;<a href="https://github.com/Hema8756/nursing-service-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-nursing-service-dark.svg"><img src="assets/project-nursing-service-light.svg" width="49%" alt="nursing-service-"></picture></a>
 
-<a href="https://github.com/Hema8756/Hema8756"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hema8756-dark.svg"><img src="assets/project-hema8756-light.svg" width="49%" alt="Hema8756"></picture></a>&nbsp;<a href="https://github.com/Hema8756/nursing-service-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-nursing-service-dark.svg"><img src="assets/project-nursing-service-light.svg" width="49%" alt="nursing-service-"></picture></a>
+<a href="https://github.com/Hema8756/musicsung"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-musicsung-dark.svg"><img src="assets/project-musicsung-light.svg" width="49%" alt="musicsung"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
 
