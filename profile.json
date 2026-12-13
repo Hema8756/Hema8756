@@ -1,8 +1,8 @@
 {
   "version": 1,
   "login": "Hema8756",
-  "seed": "#C9A227",
-  "seedFromAvatar": true,
+  "seed": "#7EC8E3",
+  "seedFromAvatar": false,
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
