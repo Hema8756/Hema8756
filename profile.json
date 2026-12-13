@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "login": "Hema8756",
+  "seed": "#C9A227",
+  "seedFromAvatar": true,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "stats",
+    "about",
+    "stack",
+    "projects",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi! i'm",
+    "name": "ꜱɪʀ ʙᴀʀʜᴏᴏᴏᴍ",
+    "subtitle": "Android & Web Developer at FLASH Team",
+    "typing": false,
+    "avatarShape": "pill",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Kafr El Sheikh, Egypt"
+      },
+      {
+        "icon": "code",
+        "label": "Kotlin, JavaScript, Web"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Developer at FLASH Team"
+      },
+      {
+        "icon": "favorite",
+        "label": "Building apps and websites from Egypt"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:kotlin",
+            "label": "Kotlin"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:html5",
+            "label": "Web"
+          },
+          {
+            "icon": "brand:android",
+            "label": "Android"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "MTWTFSS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:instagram",
+        "url": "https://www.instagram.com/x9_sung_7x"
+      },
+      {
+        "icon": "brand:facebook",
+        "url": "https://facebook.com/hema.el.knany"
+      },
+      {
+        "icon": "brand:whatsapp",
+        "url": "https://wa.me/+201067668406"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "Noor Al-Iman website",
+        "url": "https://hema8756.github.io/religious-website-/",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/Hema8756?tab=repositories",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}
