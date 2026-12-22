@@ -1,13 +1,13 @@
 {
- "key": "bbb7025f",
+ "key": "9c39c7f",
  "stars": 0,
- "contributions": 145,
- "repos": 11,
+ "contributions": 143,
+ "repos": 10,
  "followers": 3,
  "languages": [
   [
    "JavaScript",
-   12817307
+   12816696
   ],
   [
    "TypeScript",
@@ -15,11 +15,11 @@
   ],
   [
    "HTML",
-   412438
+   409002
   ],
   [
    "CSS",
-   89600
+   85496
   ]
  ],
  "days": [
@@ -30,7 +30,7 @@
     "today": false
    },
    {
-    "c": 23,
+    "c": 22,
     "day": 7,
     "today": false
    },
@@ -67,7 +67,7 @@
     "today": false
    },
    {
-    "c": 11,
+    "c": 10,
     "day": 14,
     "today": false
    },
@@ -109,7 +109,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 3,
     "day": 22,
     "today": true
    },
@@ -120,7 +120,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 3
  },
  "pins": [
@@ -187,15 +187,6 @@
    "fork": true,
    "stars": 0,
    "language": "Kotlin",
-   "topics": []
-  },
-  {
-   "name": "Hema8756.github.io",
-   "url": "https://github.com/Hema8756/Hema8756.github.io",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "CSS",
    "topics": []
   },
   {
