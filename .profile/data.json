@@ -1,13 +1,13 @@
 {
- "key": "d01d0748",
+ "key": "3174eead",
  "stars": 0,
- "contributions": 162,
+ "contributions": 170,
  "repos": 11,
  "followers": 3,
  "languages": [
   [
    "JavaScript",
-   23474277
+   23515950
   ],
   [
    "TypeScript",
@@ -23,43 +23,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 6,
-    "today": false
-   },
-   {
-    "c": 22,
-    "day": 7,
-    "today": false
-   },
-   {
-    "c": 3,
-    "day": 8,
-    "today": false
-   },
-   {
-    "c": 5,
-    "day": 9,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 10,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 11,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 12,
-    "today": false
-   }
-  ],
   [
    {
     "c": 4,
@@ -129,14 +92,27 @@
     "today": false
    },
    {
-    "c": 19,
+    "c": 21,
     "day": 26,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 6,
+    "day": 27,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 3
  },
  "pins": [
