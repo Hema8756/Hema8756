@@ -1,13 +1,13 @@
 {
- "key": "5a805beb",
+ "key": "4a745daa",
  "stars": 0,
- "contributions": 177,
- "repos": 11,
+ "contributions": 180,
+ "repos": 12,
  "followers": 3,
  "languages": [
   [
    "JavaScript",
-   23559916
+   23878693
   ],
   [
    "TypeScript",
@@ -15,11 +15,11 @@
   ],
   [
    "HTML",
-   409002
+   413769
   ],
   [
    "CSS",
-   85496
+   93132
   ]
  ],
  "days": [
@@ -104,7 +104,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 3,
     "day": 28,
     "today": true
    },
@@ -116,7 +116,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 3
  },
  "pins": [
@@ -158,6 +158,15 @@
   }
  ],
  "all": [
+  {
+   "name": "sir-barhoum",
+   "url": "https://github.com/Hema8756/sir-barhoum",
+   "text": "صفحة ʙᴀʀʜᴏᴏᴍ الشخصية — © 2026 ꜱɪʀ ʙᴀʀʜᴏᴏᴍ — ⌁ 𝐅𝐋𝐀𝐒𝐓 𝐓𝐄𝐀𝐌 ⌁",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
   {
    "name": "albedo-baileys",
    "url": "https://github.com/Hema8756/albedo-baileys",
